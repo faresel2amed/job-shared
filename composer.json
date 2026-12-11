@@ -1,0 +1,22 @@
+{
+    "name": "job/shared",
+    "description": "This is a shared package to have shared logic of moedels",
+    "type": "library",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.17"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Fares Abdallah",
+            "email": "faresel2amed@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev"
+}
